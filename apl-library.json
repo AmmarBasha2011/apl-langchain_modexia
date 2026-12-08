@@ -1,0 +1,20 @@
+{
+  "name": "langchain_modexia",
+  "package": "langchain-modexia",
+  "version": "1.0.0",
+  "title": "مكتبة langchain_modexia للغة APL",
+  "description": "مكتبة langchain_modexia للغة APL. كلمات عربية للغة APL تلف حزمة langchain_modexia.",
+  "entry": "langchain_modexia_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langchain-modexia"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langchain_modexia"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_modexia"
+}
